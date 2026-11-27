@@ -1,0 +1,8 @@
+.DS_Store
+.venv-*/
+models/
+transcricoes/
+vocabulario.txt
+__pycache__/
+app/Transcritor WhatsApp.app/
+app/.bundle-id

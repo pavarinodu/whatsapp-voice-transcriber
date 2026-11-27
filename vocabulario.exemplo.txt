@@ -1,0 +1,4 @@
+# Correções aplicadas automaticamente ao texto transcrito / automatic word corrections.
+# Copie para vocabulario.txt e edite. / Copy to vocabulario.txt and edit.
+# Formato / format:   errado => certo    (sem diferenciar maiúsculas; palavra inteira / case-insensitive, whole word)
+Anitta => Annita

@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Wrapper: usa o ambiente Python da plataforma atual (macOS ou Linux) e roda offline.
+AQUI="$(cd "$(dirname "$0")" && pwd)"
+VENV="$AQUI/.venv-$(uname -s)-$(uname -m)"
+[ -x "$VENV/bin/python" ] || { echo "Ambiente não instalado para $(uname -s)-$(uname -m). Rode: $AQUI/setup.sh" >&2; exit 1; }
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+exec "$VENV/bin/python" "$AQUI/transcrever.py" "$@"

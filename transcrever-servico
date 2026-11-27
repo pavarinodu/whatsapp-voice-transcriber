@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Usado pelo serviço do macOS: roda whatsapp-servico.py com o ambiente Python desta plataforma.
+AQUI="$(cd "$(dirname "$0")" && pwd)"
+exec "$AQUI/.venv-$(uname -s)-$(uname -m)/bin/python" "$AQUI/whatsapp-servico.py" "$@"
