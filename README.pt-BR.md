@@ -4,6 +4,11 @@
 
 Transcreva mensagens de voz do WhatsApp no Mac **100% offline**, com um botão 📝 ao lado de cada áudio no próprio app WhatsApp.
 
+<p align="center">
+  <img src="docs/demo.gif" alt="Demonstração: clique no botão ao lado de uma mensagem de voz num app de conversa fictício mostra a transcrição" width="800"><br>
+  <sub>Demonstração com um app de conversa <b>fictício</b> desenhado do zero (<code>docs/gerar_demo_gif.py</code>); nomes e mensagens são inventados.</sub>
+</p>
+
 - 🔒 **Privado**: o áudio nunca sai do seu computador. O Whisper roda localmente (ONNX via [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)), sem chave de API e sem nuvem.
 - 🖱️ **Um clique**: um botãozinho flutuante aparece ao lado de cada mensagem de voz da conversa aberta. Clique e só *aquele* áudio é transcrito.
 - 📋 O texto aparece numa janelinha, já copiado para a área de transferência, e é salvo em `.txt`.

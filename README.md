@@ -4,6 +4,11 @@
 
 Transcribe WhatsApp voice messages on your Mac **100% offline** — with a 📝 button right next to each voice message in the WhatsApp desktop app.
 
+<p align="center">
+  <img src="docs/demo.gif" alt="Demo: clicking the button next to a voice message in a mock chat app shows its transcription" width="800"><br>
+  <sub>Demo with a <b>fictional</b> chat app drawn from scratch (<code>docs/gerar_demo_gif.py</code>); names and messages are made up.</sub>
+</p>
+
 - 🔒 **Private**: audio never leaves your machine. Whisper runs locally (ONNX via [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)); no API keys, no cloud.
 - 🖱️ **One click**: a small floating button appears beside every voice message in the open chat. Click it and only *that* message is transcribed.
 - 📋 The text shows up in a small window and is copied to the clipboard and saved to a `.txt` file.
